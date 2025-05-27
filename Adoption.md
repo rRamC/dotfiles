@@ -51,7 +51,7 @@ Download the repository as a zip file to get all scripts:
 
 ```zsh
 # Download and extract repository
-curl -fsSL https://github.com/vraravam/dotfiles/archive/refs/heads/master.zip -o /tmp/dotfiles.zip;
+curl -fsSL https://github.com/rramc/dotfiles/archive/refs/heads/master.zip -o /tmp/dotfiles.zip;
 unzip -q /tmp/dotfiles.zip -d /tmp;
 
 # Set required environment variables for all scripts
@@ -203,7 +203,7 @@ rm -rf /tmp/dotfiles-master /tmp/dotfiles.zip;
 
 ### 2.1 Fork the Repository
 
-1. Go to https://github.com/vraravam/dotfiles
+1. Go to https://github.com/rramc/dotfiles
 2. Click "Fork" button
 
 That's it for forking. See § 2.2 for the one thing you'll need to provide
@@ -453,7 +453,7 @@ If you didn't change anything, skip straight to [Phase 3](#phase-3-first-time-se
 Copy-paste this single command to kick off the entire setup:
 
 ```zsh
-export GH_USERNAME='vraravam' DOTFILES_BRANCH='master' FIRST_INSTALL='true' CACHE_BUST_HEADERS='true' CURL_RETRY_OPTS='true' COLUMNS="${COLUMNS}"; curl -H "Cache-Control: no-cache, no-store, must-revalidate" -H "Pragma: no-cache" -H "Expires: 0" --retry 5 --retry-delay 10 --retry-max-time 120 --max-time 150 --connect-timeout 30 --retry-connrefused -fsSL "https://raw.githubusercontent.com/${GH_USERNAME}/dotfiles/refs/heads/${DOTFILES_BRANCH}/scripts/fresh-install-of-osx.sh?$(date +%s)" | zsh 2>&1 | tee "${HOME}/Downloads/fresh-install-of-osx.log"; unset FIRST_INSTALL;
+export GH_USERNAME='rramc' DOTFILES_BRANCH='master' FIRST_INSTALL='true' CACHE_BUST_HEADERS='true' CURL_RETRY_OPTS='true' COLUMNS="${COLUMNS}"; curl -H "Cache-Control: no-cache, no-store, must-revalidate" -H "Pragma: no-cache" -H "Expires: 0" --retry 5 --retry-delay 10 --retry-max-time 120 --max-time 150 --connect-timeout 30 --retry-connrefused -fsSL "https://raw.githubusercontent.com/${GH_USERNAME}/dotfiles/refs/heads/${DOTFILES_BRANCH}/scripts/fresh-install-of-osx.sh?$(date +%s)" | zsh 2>&1 | tee "${HOME}/Downloads/fresh-install-of-osx.log"; unset FIRST_INSTALL;
 ```
 
 Note: This command is ready to copy-paste-run as-is on `vraravam`'s own machines.

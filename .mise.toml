@@ -12,3 +12,6 @@
 # To install gems for this repo, run: scripts/install-ruby26-gems.rb
 [settings]
 disable_tools = ["ruby"]
+
+[tools]
+ruby = "4.0.6"

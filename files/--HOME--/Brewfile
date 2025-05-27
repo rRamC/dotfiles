@@ -104,7 +104,7 @@ brew 'zsh-patina',  # Rust-based syntax highlighter for cli
   postinstall: 'zsh-patina restart >/dev/null 2>&1 || true'
 
 # casks pulled in for base configs (if these are absent, you will get errors and things won't work)
-cask 'iterm2@beta'
+cask 'iterm2'
 
 # FIRST_INSTALL: While re-imaging the OS or setting up for the first time, install only the bare minimum apps/utilities above this line so that the rest of the backup restoration can proceed faster. (The install scripts cut this file at this exact line -- keep the '# FIRST_INSTALL:' prefix.)
 
@@ -168,6 +168,66 @@ cask 'wordcraft'
 brew 'ollama', link: true, restart_service: :changed
 # brew 'jundot/omlx/omlx', trusted: true, restart_service: :changed if is_arm
 brew 'anomalyco/tap/opencode-v2', trusted: true
+
+# Vorssaint is causing zoom to hang while joining meetings
+# cask 'vorssaint/tap/vorssaint', trusted: true, postinstall: "\"#{setup_login_items_script}\" -a 'Vorssaint'"
+
+# Customizations on top of the base setup
+tap 'hashicorp/tap'
+
+brew 'awscli'
+brew 'docker-compose'
+brew 'fzf'
+brew 'gradle'
+brew 'gemini-cli'
+brew 'kubernetes-cli'
+brew 'protobuf'
+brew 'tig'
+brew 'tmux'
+brew 'uv'
+
+brew 'contentful-cli'
+brew 'curl-impersonate'
+brew 'deno'
+brew 'gh'
+brew 'go'
+brew 'mpv'
+brew 'pre-commit'
+brew 'hashicorp/tap/terraform', trusted: true
+brew 'trivy'
+brew 'tree'
+brew 'yt-dlp'
+
+cask 'android-platform-tools'
+cask 'claude'
+cask 'cloudflare-warp'
+cask 'cursor'
+cask 'dbeaver-community'
+cask 'drawio'
+cask 'ferdium'
+cask 'google-chrome'
+cask 'jetbrains-toolbox'
+cask 'microsoft-teams'
+cask 'raycast', postinstall: "\"#{setup_login_items_script}\" -a 'Raycast'"
+cask 'session-manager-plugin'
+cask 'windsurf'
+
+cask 'antigravity'
+cask 'antigravity-cli'
+cask 'anydesk'
+cask 'chatgpt'
+cask 'codex'
+cask 'codexbar'
+cask 'github' # GitHub Desktop; separate from the `gh` CLI
+cask 'gitify'
+cask 'google-gemini'
+cask 'obsidian'
+cask 'ollama-app', restart_service: :changed
+cask 'postman'
+cask 'slack'
+cask 'soapui'
+cask 'viber'
+cask 'vlc'
 
 # brew 'mas'
 # mas 'PDFgear', id: 6469021132
