@@ -461,3 +461,18 @@ node_modules/
 # Do NOT ignore the following files/directories
 !/.bundle/config
 !/.omlx/settings.json
+
+
+.anydesk
+.claude
+.codex
+.codeium
+.config/joplin-desktop
+.config/raycast
+.copilot
+.cursor
+.devin*
+.windsurf
+nltk_data
+.aws/sso/cache
+.sonar/user

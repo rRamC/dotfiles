@@ -5,3 +5,6 @@
 # to work on a brand new Mac before mise/Homebrew Ruby is installed.
 [settings]
 disable_tools = ["ruby"]
+
+[tools]
+ruby = "4.0.6"

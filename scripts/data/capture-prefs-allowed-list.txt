@@ -321,6 +321,7 @@ com.googlecode.iterm2
 com.googlecode.iterm2.private
 com.googlecode.munki.ManagedSoftwareCenter
 com.jgraph.drawio.desktop
+com.jetbrains.intellij
 com.lowtechguys.ZoomHider
 com.macpaw.site.theunarchiver
 com.microsoft.autoupdate.fba
@@ -351,6 +352,9 @@ eu.exelban.Stats
 icloudmailagent
 io.github.keycastr
 io.rancherdesktop.app
+jetbrains.iu.251
+jetbrains.iu.csat
+jetbrains.jetprofile.asset
 keybase.Electron
 menu.nomad.DEPNotify
 net.sourceforge.Monolingual

@@ -65,6 +65,9 @@ ohmyzsh/ohmyzsh path:lib/termsupport.zsh kind:defer
 # Oh-My-Zsh plugins -- only the ones actively used
 # ──────────────────────────────────────────────────────────────────────────────
 
+# DEFERRED: provides git_current_branch and other helpers used by the Git plugin.
+ohmyzsh/ohmyzsh path:lib/git.zsh kind:defer
+
 # DEFERRED: defines only ls/ll/la/… aliases -- no ZLE hooks or setopts.
 # Safe to defer; aliases are available before any keypress is processed.
 ohmyzsh/ohmyzsh path:plugins/eza kind:defer
@@ -72,6 +75,7 @@ ohmyzsh/ohmyzsh path:plugins/eza kind:defer
 # git plugin removed: provided 431 lines of aliases, but only 'gco' was used.
 # Replaced with 'co = checkout' alias in .gitconfig (see git-config.md).
 # Saves ~2ms deferred load time and eliminates 400+ unused aliases.
+ohmyzsh/ohmyzsh path:plugins/git kind:defer
 
 # DEFERRED: Colors man pages (red headers, green underlines, yellow highlights).
 # Zero overhead - just sets LESS_TERMCAP_* env vars for the less pager.
